@@ -1,0 +1,4 @@
+Model,Test Loss,Test Accuracy (%)
+Mean-pooled embedding baseline,0.68012,78.17
+Plain multi-kernel CNN,0.58093,79.00
+Gated multi-kernel CNN (extension),0.53533,81.27

@@ -1,0 +1,6 @@
+numpy
+matplotlib
+datasets
+huggingface_hub
+pillow
+torch
